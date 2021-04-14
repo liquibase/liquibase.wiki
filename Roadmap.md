@@ -28,12 +28,15 @@ For 2021, we'll particularly focus in the following themes.
 - Expanding extensibility support and capabilities
 - Improve community collaboration
 
+## Ease of use
+- [ ] New CLI with better help and more user-friendliness
+
 ## Expanded extensibility
-- [ ] :runner: Complete the `liquibase.configuration` API
-- [ ] :runner: Complete the `liquibase.command` API
+- [ ] Complete the `liquibase.configuration` API
+- [ ] Complete the `liquibase.command` API
 
 ## Community Support
-- [ ] :runner: Improve management of issues and PRs
+- [ ] Improve management of issues and PRs
 - [ ] Switch to Github Actions as a build server
 
 ## Summary
