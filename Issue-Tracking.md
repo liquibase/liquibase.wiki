@@ -2,16 +2,19 @@ This page descries how we track issues in the [liquibase](https://github.com/liq
 
 ## Issue Planning and Tracking
 
-### Backlog
+We use [github Issues and PRs](https://github.com/liquibase/liquibase/issues?q=) to track and process work.
 
-New issues and pull requests initially go to our [Unprocessed Items](https://github.com/liquibase/liquibase/projects/1) board for triage and sorting. 
+The Liquibase Community team watches that queue and moves the item to the [Liquibase Community Org Project](https://github.com/orgs/liquibase/projects/3/views/1?layout=board) (beta) for initial triage, assignment, and processing.
 
-The Liquibase team watches that board and either handles the issue directly from there or sends it to either the [Bug Backlog](https://github.com/liquibase/liquibase/projects/4) or [Enhancement Backlog](https://github.com/liquibase/liquibase/projects/3) for further tracking and sorting.
+We are in the process of maturing this board to better indicate how everyone can best help move issues and PRs along through the process. Stay tuned.
 
-### On Deck
-
-Issues that are ready to be worked on in a release will be moved to the [On Deck Milestone](https://github.com/liquibase/liquibase/milestone/3). This is the holding area for tickets that will be addressed "Real Soon Now"(tm), although not necessarily in the very next release. 
 
 ### Planned for Release
 
-As tickets are set to be included in a particular release, they will be assigned the appropriate [milestone](https://github.com/liquibase/liquibase/milestones).
+As tickets are set to be included in a release, we will set the [milestone](https://github.com/liquibase/liquibase/milestones) to `NEXT` to indicate the NEXT planned release.
+
+If a PR does not require a release, no milestone will be set and the `Requires Release` field in [Liquibase Community Org Project](https://github.com/orgs/liquibase/projects/3/views/1?layout=board) will be set to `REL-N`.
+
+### Released
+
+When a PR is released, we will set the [milestone](https://github.com/liquibase/liquibase/milestones) to the actual release number.
