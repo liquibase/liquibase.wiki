@@ -12,7 +12,7 @@ The Liquibase Community is made up of people who use our software, developers wh
 
 
 ### What types of users generally participate in the community?
-Community Supporters, Content Contributors, Developers, and Liquibase staff
+People who use Liquibase, Community Supporters, Content Contributors, Developers, and Liquibase staff
 
 ***
 
