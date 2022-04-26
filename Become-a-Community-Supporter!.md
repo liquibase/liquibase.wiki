@@ -3,12 +3,12 @@
 ## The Basics
 
 ### Goal: 
-The Liquibase user community is a vibrant place where people enjoy collaborating and sharing knowledge with others. We call the people who help out other Liquibasers Community Supporters, employees and community members alike. The beauty of open source is that we all work together to build something that helps all of us. 
+The Liquibase user community is a vibrant place where people enjoy collaborating and sharing knowledge with others. We call the people who help out other Liquibasers Community Supporters, employees, and community members alike. The beauty of open source is that we all work together to build something that helps all of us. 
 
 Let’s review what Community Supporters can do to help out.
 
 ### What is the Liquibase Community?
-The Liquibase Community is made up of people who use our software, developers who help build our open-source application, and people who want to share their knowledge of Liquibase and other databases and applications with others. We exist on multiple platforms. To learn more, visit the https://liquibase.org/community/community-supporters page on our website.
+The Liquibase Community is made up of people who use our software, developers who help build our open-source application, and people who want to share their knowledge of Liquibase and other databases and applications with others. We exist on multiple platforms. To learn more, visit the [Community Supporters](https://liquibase.org/community/community-supporters) page on our website.
 
 
 ### What types of users generally participate in the community?
