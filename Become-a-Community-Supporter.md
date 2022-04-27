@@ -14,7 +14,7 @@ We are the people who help answer community questions on the Liquibase Forum, St
 ***
 
 ## Liquibase Community Platforms
-We go where the Liquibase community congregates. As questions are posted on the following platforms, a member of the Liquibase Community team will review them and share them in the special invite-only Liquibase-Community Slack channel ( #topic-tech-questions-community ) for community supporters to review and answer.
+As questions are posted on the following platforms, a member of the Liquibase Community team will review them and share them in the special invite-only Liquibase-Community Slack channel ( #topic-tech-questions-community ) for community supporters to review and answer.
 
 1. [Liquibase Community Forum](https://forum.liquibase.org/)
 2. [Stack Overflow](https://stackoverflow.com/questions/tagged/liquibase?tab=Newest)
