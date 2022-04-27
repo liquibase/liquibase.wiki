@@ -41,7 +41,6 @@ As a community supporter, it is important that you join our invite-only Communit
 * [ :eyes: ] Items marked with eyes are currently being worked on. 
 * [ :raised_hands: ] Show that you think the team's answer was "nicely done." 
 * Each item in need of support will have its' own thread - please try to keep things contained to threads to avoid confusion.
-* When you are reviewing a request click the two eyes “taking a look” emoji to show it’s being worked on.
 
 #### Example:
 <img width="575" alt="supporter example" src="https://user-images.githubusercontent.com/100306940/165144271-053a6ae5-6b38-497f-86c4-a3ce5ab92854.png">
