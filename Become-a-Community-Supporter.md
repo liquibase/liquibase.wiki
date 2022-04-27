@@ -14,13 +14,12 @@ We are the people who help answer community questions on the LiquibaseForum, Sta
 ***
 
 ## Liquibase Community Platforms
-Our philosophy is to meet our users and customers where they are, but following multiple platforms is challenging. As questions are posted on the listed platforms, a member of the Liquibase Community team will review them and share them in the special invite-only Liquibase-Community Slack channel ( #topic-tech-questions-community ) for community supporters to review and answer.
+We go where the Liquibase community congregates. As questions are posted on the following platforms, a member of the Liquibase Community team will review them and share them in the special invite-only Liquibase-Community Slack channel ( #topic-tech-questions-community ) for community supporters to review and answer.
 
-## Other Community Support Platforms
 1. [Liquibase Community Forum](https://forum.liquibase.org/)
 2. [Stack Overflow](https://stackoverflow.com/questions/tagged/liquibase?tab=Newest)
 3. [Liquibase Issues in GitHub](https://github.com/liquibase/liquibase/issues)
-4. [Join the Liquibase Community Discord Server](https://discord.gg/wRTRgqWzQD)
+4. [Community Discord Server](https://discord.gg/wRTRgqWzQD)
 
 ***
 
