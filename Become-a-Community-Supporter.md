@@ -60,7 +60,7 @@ As a community supporter, it is important that you join our invite-only Communit
 #### What you get in return
 * The wonderful feeling that you're helping others.
 * Recognition from Liquibase
-* Recognition with your peers
+* Recognition from your peers
 * See your progress on the [Supporters Leaderboard](https://www.liquibase.org/community/community-supporters) and celebrate your success!
 
 As you contribute by answering questions for other community members, your activity will count towards your [Liquibase Legends](https://liquibase.org/community/liquibase-legends) achievements. In Legends, you can watch your progress on the leaderboard and earn cool Liquibase swag. As you answer more questions, you'll achieve higher levels. New titles reflect your accomplishments and can be shared on social. 
