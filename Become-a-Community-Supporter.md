@@ -32,21 +32,24 @@ As a community supporter, it is important that you join our invite-only Communit
 
 #### How we all act
 * Check in when you can to help out!
-* No punks, no jerks - follow the code of conduct.
+* No punks, no jerks - follow the [Code of Conduct](https://github.com/liquibase/liquibase/blob/master/CODE_OF_CONDUCT.md)
 * Support the community but also your peers in this group by asking for, giving, and receiving help when needed.
 
 #### Steps for how we handle questions
 * Review Tabby's questions in the #topic-tech-questions-community shared slack channel for unanswered questions you can answer.
-* :white_check_mark: Items marked with the checkmark have been answered.
-* :eyes: Items marked with eyes are currently being worked on. 
-* :raised_hands: Show that you think the team's answer was "nicely done." 
+* [ :white_check_mark: ] Items marked with the checkmark have been answered.
+* [ :eyes: ] Items marked with eyes are currently being worked on. 
+* [ :raised_hands: ] Show that you think the team's answer was "nicely done." 
 * Each item in need of support will have its' own thread - please try to keep things contained to threads to avoid confusion.
 * When you are reviewing a request click the two eyes “taking a look” emoji to show it’s being worked on.
+
+#### Example:
+<img width="575" alt="supporter example" src="https://user-images.githubusercontent.com/100306940/165144271-053a6ae5-6b38-497f-86c4-a3ce5ab92854.png">
 
 #### Ways to help grow our community
 * Welcome new users when they post for the first time
 * Acknowledge existing users when they return after being away
-* Talk to people - respond and be curious about posts to spark a longer, more meaningful conversation
+* Talk to people - be curious about posts to spark longer, more meaningful conversations
 * Upvote contributions that you like
 * Mark clear, correct answers as "accepted answers" 
 
@@ -54,11 +57,6 @@ As a community supporter, it is important that you join our invite-only Communit
 * Search https://docs.liquibase.com/home.html for an answer
 * Search https://www.google.com/ or other resource sites for an answer
 
-
-
-
-#### Example:
-<img width="575" alt="supporter example" src="https://user-images.githubusercontent.com/100306940/165144271-053a6ae5-6b38-497f-86c4-a3ce5ab92854.png">
 
 #### What you get in return
 * The wonderful feeling that you're helping others.
