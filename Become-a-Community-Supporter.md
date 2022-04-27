@@ -3,13 +3,13 @@
 ## The Basics
 
 ### Goal: 
-The Liquibase user community is a vibrant place where people enjoy collaborating and sharing knowledge with each other. The beauty of open source is that we all work together to build something that helps all of us. 
+The Liquibase community is a vibrant place where people enjoy collaborating and sharing knowledge with each other. The beauty of open source is that we work together to build something that helps us all. 
 
 Let’s review what Community Supporters do to help out.
 
 ### What do Community Supporters do?
 
-We are the people who help answer community questions on the LiquibaseForum, StackOverflow, and anywhere else the community congregates. 
+We are the people who help answer community questions on the Liquibase Forum, StackOverflow, and anywhere else the community congregates. 
 
 ***
 
@@ -24,15 +24,31 @@ We go where the Liquibase community congregates. As questions are posted on the 
 ***
 
 ## Supporter Central
-### Community Support Slack Channel
+
+### How to Join
 As a community supporter, it is important that you join our invite-only Community Support Slack shared channel. This will be our central hub for coordinating with the Liquibase team and Community Supporters. To be invited to this channel, please email community@liquibase.com with your name and the email address you use with Slack. A member of the team will add you soon.
 
-As you contribute by answering questions for other community members, remember that your activity will count towards your [Liquibase Legends](https://liquibase.org/community/liquibase-legends) stats. With the Legends program, you can earn cool Liquibase swag as well as achieve new titles that reflect your accomplishments and can be shared on social. We know you’re giving of your time to help out, and we appreciate it very much. This kind of collaboration is one of the best things about open-source software. We are happy to be sharing this community with you.
+### How to Participate
 
-### Expectations of community supporters
+#### How we all act
 * Check in when you can to help out!
 * No punks, no jerks - follow the code of conduct.
 * Support the community but also your peers in this group by asking for, giving, and receiving help when needed.
+
+#### Steps for what you'll do
+
+
+### What you get in return
+
+* The wonderful feeling that you're helping others.
+* Recognition from Liquibase
+* Recognition with your peers
+
+As you contribute by answering questions for other community members, your activity will count towards your [Liquibase Legends](https://liquibase.org/community/liquibase-legends) achievements. In Legends, you can watch your progress on the leaderboard and earn cool Liquibase swag. As you answer more questions, you'll achieve higher levels. New titles reflect your accomplishments and can be shared on social. 
+
+We know you’re giving of your time to help out, and we appreciate it very much. This kind of collaboration is one of the best things about open-source software. We are happy to be sharing this community with you.
+
+### Expectations of community supporters
 
 ### Community Support Request Format and Handling
 When posting a question please follow this format for adding them to our slack channel.
