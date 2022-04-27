@@ -3,16 +3,13 @@
 ## The Basics
 
 ### Goal: 
-The Liquibase user community is a vibrant place where people enjoy collaborating and sharing knowledge with others. We call the people who help out other Liquibasers Community Supporters, employees, and community members alike. The beauty of open source is that we all work together to build something that helps all of us. 
+The Liquibase user community is a vibrant place where people enjoy collaborating and sharing knowledge with each other. The beauty of open source is that we all work together to build something that helps all of us. 
 
-Let’s review what Community Supporters can do to help out.
+Let’s review what Community Supporters do to help out.
 
-### What is the Liquibase Community?
-The Liquibase Community is made up of people who use our software, developers who help build our open-source application, and people who want to share their knowledge of Liquibase and other databases and applications with others. We exist on multiple platforms. To learn more, visit the [Community Supporters](https://liquibase.org/community/community-supporters) page on our website.
+### What do Community Supporters do?
 
-
-### What types of users generally participate in the community?
-People who use Liquibase, Community Supporters, Content Contributors, Developers, and Liquibase staff
+We are the people who help answer community questions on the LiquibaseForum, StackOverflow, and anywhere else the community congregates. 
 
 ***
 
@@ -78,6 +75,5 @@ When posting a question please follow this format for adding them to our slack c
 ### Identify and promote Accepted Answers
 * When a topic has a clear, correct answer, mark it as an Accepted Answer
 
-
-### See your progress and celebrate your success!
-[Community Support Charts](https://docs.google.com/presentation/d/1epNcV3Qb1vL56mz4YAaqsnhuQvbEt105wqP9WVxusps/edit#slide=id.g1036fdadd94_0_67)
+### See your progress on the Supporters Leaderboard and celebrate your success!
+https://www.liquibase.org/community/community-supporters
