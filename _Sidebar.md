@@ -1,5 +1,5 @@
 **Project Management**
-* [[Roadmap]]
+* [Roadmap](https://ideas.liquibase.com)
 * [[Issue Tracking]]
 * [Release Plans](https://github.com/liquibase/liquibase/milestones?state=open)
 
