@@ -40,7 +40,7 @@ The overall steps in this milestone are:
 
 ### Step 1
 
-The first step in adding support for your database is [defining a new liquibase.database.Database implementation](Database.md).
+The first step in adding support for your database is [defining a new liquibase.database.Database implementation]([Extension Guides] [Additional Database] Database.md).
 Visit that topic for detailed information on creating that class.
 
 The Database implementation acts as a dialect definition and facade to your database. 
