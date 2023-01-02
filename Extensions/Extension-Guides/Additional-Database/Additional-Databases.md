@@ -130,7 +130,7 @@ The general pattern for both is to create a new class which returns a higher pri
 You will likely have a number of failures across the two types of functionality:
 
 - Failing Change calls, which require you to [define new SqlGenerator implementations](Sql-Generator) 
-- Failing Snapshot calls, which require you to [define a new SnapshotGenerator implementations](Snapshot-Generator)
+- Failing Snapshot calls, which require you to [define a new SnapshotGenerator implementations](Extension-Guides~Additonal-Database~Snapshot-Generator)
 
 Once all the Test Harness tests are passing, you will be able to use change types in XML/YAML/JSON changelogs as well as any snapshot based functionality.
 For example, all of this should now work:
