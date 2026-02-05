@@ -1,7 +1,6 @@
 **Project Management**
-* [Roadmap](https://ideas.liquibase.com)
+* [Roadmap](https://github.com/liquibase/liquibase.wiki.git)
 * [[Issue Tracking]]
-* [Release Plans](https://github.com/liquibase/liquibase/milestones?state=open)
 
 **Contributing**
 * [Become a Community Supporter](https://github.com/liquibase/liquibase/wiki/Become-a-Community-Supporter)
