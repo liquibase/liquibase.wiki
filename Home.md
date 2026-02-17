@@ -7,3 +7,5 @@ These pages are primarily intended for those who wish to contribute to the Liqui
 Please refer to the sidebar (on the right) for details on Project Management, Contributing to Liquibase, and Documentation.
 
 If you are looking for more information on using Liquibase, please visit [liquibase.com](https://liquibase.com) and follow us on [Twitter](https://twitter.com/liquibase)!
+
+Upcoming Liquibase Community Release: Spring 2026
